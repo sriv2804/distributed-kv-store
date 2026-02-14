@@ -1,0 +1,27 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Binaries and build dirs
+bin/
+build/
+dist/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# Env/config (if any)
+.env
+
+# Node/proto tooling caches (if added later)
+node_modules/
+
+# Local scratch files (do not push)
+http_go.txt

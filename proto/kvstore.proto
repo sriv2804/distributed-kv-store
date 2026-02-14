@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+// This tells Go where to put the generated files
+option go_package = "./proto";
+
+package kvstore;
+
+// The Service Definition
+service KVService {
+  rpc Set(SetRequest) returns (SetResponse);
+  rpc Get(GetRequest) returns (GetResponse);
+}
+
+message SetRequest {
+  string key = 1;
+  string value = 2;
+  int64 ttl_seconds = 3;
+}
+
+message SetResponse {
+  bool success = 1;
+}
+
+message GetRequest {
+  string key = 1;
+}
+
+message GetResponse {
+  string value = 1;
+  bool found = 2;
+}
